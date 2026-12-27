@@ -1,16 +1,20 @@
-### Hi there 👋
+# Hi, I'm Alexander
 
-<!--
-**4l3ks22/4l3ks22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a master's student in Computer Science at Roskilde University and a student safety data analyst at Falck in Copenhagen. I work mostly with Python, SQL and C#, and I graduate in June 2027.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Movie database web app](https://github.com/4l3ks22/IT-Complex-Systems-Project) | Search, ratings and bookmarks for movies and series, built in a team of three | C#, ASP.NET Core, React, PostgreSQL |
+| [Neural network from scratch](https://github.com/4l3ks22/Bachelor-Neural-Networks) | Recognises handwritten digits without a machine learning library, built with one partner | Java |
+| [Plant watering system](https://github.com/4l3ks22/Plant-Watering-System-Arduino) | Waters a plant when the soil is dry, built with one partner | C++, Arduino |
+| Marathon slowdown prediction (not public yet) | Predicts how a marathon will end from 235,000 race results, built with one partner | Python, Keras, Gradio |
+
+## Tools
+
+Python (pandas, NumPy, Keras), SQL, PostgreSQL, Power BI, C#, Java, JavaScript, React, Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alexander-kuba22) · [ak.alexanderkuba22@gmail.com](mailto:ak.alexanderkuba22@gmail.com)
