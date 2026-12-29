@@ -17,4 +17,4 @@ Python (pandas, NumPy, Keras), SQL, PostgreSQL, Power BI, C#, Java, JavaScript, 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/alexander-kuba22) · [ak.alexanderkuba22@gmail.com](mailto:ak.alexanderkuba22@gmail.com)
+[Website](https://4l3ks22.github.io) · [LinkedIn](https://www.linkedin.com/in/alexander-kuba22) · [alexander.kuba@proton.me](mailto:alexander.kuba@proton.me)
